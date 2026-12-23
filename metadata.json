@@ -1,0 +1,6 @@
+{
+  "name": "Shehin & Sulekha — Wedding Invitation",
+  "description": "Official digital wedding and Nikkah invitation for Shehin B.R. and Sulekha Azad on Sunday, 10th January 2027 at Kings Convention Centre, Varkala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
